@@ -2,9 +2,9 @@
 
 Lista derivada de la base de datos de [Open Food Facts](https://openfoodfacts.org) y sus colaboradores, usada por la app Boni Pantry para sugerir productos mientras se escribe.
 
-`productos-es.tsv.gz`: 328.397 productos con nombre vendidos en España, según la exportación del 2026-12-26. Texto UTF-8 separado por tabuladores, sin cabecera: código de barras, nombre, marcas y cantidad. Los más escaneados van primero.
+`productos-es.tsv.gz`: 328.396 productos con nombre vendidos en España, según la exportación del 2026-12-26. Texto UTF-8 separado por tabuladores, sin cabecera: código de barras, nombre, marcas y cantidad. Los más escaneados van primero.
 
-Cambios respecto al original: solo productos con `en:spain` en sus países, con nombre y código de 8 a 14 cifras; solo esos cuatro campos; espacios y caracteres de control normalizados, textos recortados y correos, usuarios y enlaces quitados. No incluye fotos ni datos de personas usuarias de Boni Pantry.
+Cambios respecto al original: solo productos con `en:spain` en sus países, con nombre y código de 8 o de 12 a 14 cifras; solo esos cuatro campos; espacios y caracteres de control normalizados, textos recortados y correos, usuarios y enlaces quitados. No incluye fotos ni datos de personas usuarias de Boni Pantry.
 
 ## Licencia
 

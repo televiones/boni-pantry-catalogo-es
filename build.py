@@ -12,7 +12,7 @@ import re
 import sys
 
 OUT = "productos-es.tsv.gz"
-LIMITS = {"name": 120, "brand": 80, "size": 40}
+LIMITS = {"name": 80, "brand": 80, "size": 40}
 
 
 # Hay correos, usuarios y enlaces escritos por error en los campos: no se publican.
@@ -50,7 +50,7 @@ def main():
             continue
         code = row[at["code"]]
         name = clean(row[at["product_name"]], LIMITS["name"])
-        if not re.fullmatch(r"[0-9]{8,14}", code) or not name:
+        if not re.fullmatch(r"[0-9]{8}|[0-9]{12,14}", code) or not name:
             continue
         products.setdefault(code, (
             number(row[at["unique_scans_n"]]),
